@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS | AI studio - Создание видео в нейросети</title>
+    
+    <!-- Подключаем шрифт Tilda Sans -->
+    <link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-sans.css" type="text/css" />
+
+    <!-- Подключение библиотеки для анимаций -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Подключение файла стилей -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- === ШАПКА САЙТА (HEADER) === -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">MS | AI studio</a>
+            <nav class="header__menu">
+                <ul class="header__nav">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#form">Контакты</a></li>
+                </ul>
+                <a href="#form" class="btn header__btn">Заказать видео</a>
+            </nav>
+            <button class="hamburger-btn" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- === ГЛАВНЫЙ ЭКРАН (HERO) === -->
+        <section class="hero">
+            <div class="promo-card">
+                <h1>Видео в нейросети от MS | AI</h1>
+                <p>Современный подход в создании контента, используя лучшие ИИ на рынке</p>
+                <a href="#form" class="btn">Заказать видео</a>
+            </div>
+        </section>
+
+        <!-- === ПУБЛИКАЦИИ В СМИ === -->
+        <section id="media" class="media" data-aos="fade-up">
+            <div class="container">
+                <h2>Публикации в СМИ</h2>
+                <div class="media-grid">
+                    <div class="media-item"><img src="images/photo1.jpg" alt="Логотип Кинопоиск"></div>
+                    <div class="media-item"><img src="images/photo2.jpg" alt="Логотип Москва 24"></div>
+                    <div class="media-item"><img src="images/photo3.jpg" alt="Логотип Редакция"></div>
+                    <div class="media-item"><img src="images/photo4.jpg" alt="Логотип Metro"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === УСЛУГИ === -->
+        <section id="services" class="portfolio" data-aos="fade-up">
+            <div class="container">
+                <h2>Наши услуги</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <div class="video-item">
+                            <img src="images/pictures1.webp" alt="Видео для соц. сетей" class="video-poster">
+                            <video src="videos/video1.mp4" muted loop playsinline></video>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3>Видео для соц. сетей в ИИ</h3>
+                            <p>Генерируем стильные, продающие видео для соцсетей с помощью ИИ. Быстро, без съёмок и лишних затрат. Идеально для рекламы, контента и имиджевых роликов.</p>
+                            <a href="#form" class="btn portfolio-card__btn">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card">
+                        <div class="video-item">
+                            <img src="images/pictures2.webp" alt="Создание и оживление аватара" class="video-poster">
+                            <video src="videos/video2.mp4" muted loop playsinline></video>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3>Создание и оживление аватара</h3>
+                            <p>Ваш виртуальный двойник может говорить, поздравлять, продавать и взаимодействовать с аудиторией.</p>
+                            <a href="#form" class="btn portfolio-card__btn">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card">
+                        <div class="video-item">
+                            <img src="images/pictures3.webp" alt="Видео поздравление" class="video-poster">
+                            <video src="videos/video3.mp4" muted loop playsinline></video>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3>Видео поздравление в ИИ</h3>
+                            <p>Уникальные видео-поздравления, созданные ИИ. Вы выбираете стиль, текст и настроение — мы генерируем эффектный ролик для коллег, партнёров или близких.</p>
+                            <a href="#form" class="btn portfolio-card__btn">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === О НАС === -->
+        <section id="about" class="about-section">
+            <div class="about-promo-wrapper">
+                <div class="promo-card" data-aos="zoom-in">
+                    <h2>О MS | AI studio</h2>
+                    <p>Мы создаём уникальные видео, в которых технологии и креатив объединяются. Используем лучшие алгоритмы генерации видео и монтажа с ИИ для быстрого и качественного результата.</p>
+                </div>
+            </div>
+            <div class="features-container" data-aos="fade-up">
+                <div class="container">
+                    <div class="why-us-grid">
+                        <div class="why-us-item">
+                            <div class="why-us-number">1</div>
+                            <div class="why-us-text">
+                                <h3>Не дорого</h3>
+                                <p>Главное преимущество, секунда создания видео + монтаж стоит 300 рублей.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item">
+                            <div class="why-us-number">2</div>
+                            <div class="why-us-text">
+                                <h3>Лучшие ИИ на рынке</h3>
+                                <p>В руках нашей команды лучшие ИИ-инструменты на рынке.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item">
+                            <div class="why-us-number">3</div>
+                            <div class="why-us-text">
+                                <h3>Создание видео от А до Я</h3>
+                                <p>Мы берем всю работу, от идеи и сценария до готового видео на себя.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- === ОТЗЫВЫ === -->
+        <section id="reviews" class="reviews" data-aos="fade-up">
+            <div class="container reviews__container"> <!-- Добавлен новый класс для позиционирования -->
+                <h2>Отзывы наших клиентов</h2>
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="review-item"><p class="review-text">"Очень рада сотрудничеству, мастерски подготавливает видео, я показывала знакомым не отличили от реальных персонажей, выполняется работа качественно и оперативно, очень рада сотрудничеству, профессионал"</p><div class="review-author"><img src="images/review1.webp" alt="Фото автора"><div class="author-info"><span class="author-name">Илона Методиева</span><span class="author-title">Предприниматель</span></div></div></div>
+                        <div class="review-item"><p class="review-text">"Сделали с ms_ai три ролика для моего блога. Результат превзошел все ожидания, подписчики в восторге!"</p><div class="review-author"><img src="images/review2.webp" alt="Фото автора"><div class="author-info"><span class="author-name">Блогер Яна Король</span><span class="author-title">Блогер</span></div></div></div>
+                        <div class="review-item"><p class="review-text">"Нужно было быстро сделать креативное видео-поздравление. Ребята справились на отлично. В любом случае отличная работа."</p><div class="review-author"><img src="images/review3.webp" alt="Фото автора"><div class="author-info"><span class="author-name">Сергей</span><span class="author-title">Менеджер проекта</span></div></div></div>
+                    </div>
+                </div>
+                <!-- Кнопки вынесены за пределы slider-container для удобства позиционирования -->
+                <button class="slider-btn slider-btn-prev" aria-label="Предыдущий отзыв">&lt;</button>
+                <button class="slider-btn slider-btn-next" aria-label="Следующий отзыв">&gt;</button>
+            </div>
+        </section>
+
+        <!-- === ФОРМА ОБРАТНОЙ СВЯЗИ === -->
+        <section id="form" class="form-section" data-aos="fade-up">
+            <div class="container">
+                <h2>Наши контакты</h2>
+                <div class="form-grid">
+                    <div class="contact-info">
+                        <ul class="contact-list">
+                            <li><strong>Телефон:</strong> <a href="tel:+79139620202">+79139620202</a></li>
+                            <li><strong>E-mail:</strong> <a href="mailto:fores069@icloud.com">fores069@icloud.com</a></li>
+                            <li><strong>Telegram:</strong> <a href="https://t.me/fores069" target="_blank">@fores069</a></li>
+                        </ul>
+                    </div>
+                    <form class="order-form" id="contact-form">
+                        <div class="form-group"><label for="name">Ваше имя</label><input type="text" id="name" name="name" required></div>
+                        <div class="form-group"><label for="telegram">Ваш телеграм</label><input type="text" id="telegram" name="telegram" placeholder="@username"></div>
+                        <div class="form-group"><label for="phone">Ваш телефон (необязательно)</label><input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__"></div>
+                        <div class="form-group"><label for="message">Опишите вашу задачу (необязательно)</label><textarea id="message" name="message" rows="4"></textarea></div>
+                        <button type="submit" class="btn">Заказать</button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- === ПОДВАЛ (FOOTER) === -->
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> MS | AI studio. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
